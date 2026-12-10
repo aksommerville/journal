@@ -62,9 +62,18 @@ The main rule for all characters is they are whatever the game needs them to be.
 - Kleptomania
 - All Fifty Two
 - Just Below the Surface
+- Kidnapped
 - Bellacopia Maleficia
 
 Dot has never been a secondary or incidental character, but I don't rule that out.
+
+As of Kidnapped, there are more Dot games than Zelda games -- 21 vs 20.
+That's per [Nintendo's list](https://www.nintendo.com/au/zelda/history/?srsltid=AY6E961MyKhbumzsmX8UdxoAsgOvkjot9SyejqDPvyOaq0cNrjRrq6Q8),
+which treats the Oracles as one and doesn't count the CDI games, rereleases, or side-channel games like Hyrule Warriors.
+A [more complete list](https://www.reddit.com/r/zelda/comments/1l4l377/all_every_legend_of_zelda_game_in_release_order/) shows 54
+(should be 55, but the list was published before the Ocarina of Time remake).
+
+A few more, and there will be more Dot games than Bond movies (25 Eon ones, thru No Time To Die).
 
 ## Items
 
@@ -72,6 +81,7 @@ Let's keep track of all the things Dot can acquire across all her games.
 Inert and diegetic things don't count (Presto Changeo or Kleptomania, those pumpkins aren't items per se).
 Also permanent built-in things don't count (Queen of Clocks's wand eg).
 Or oddball one-off kind of things like Bellacopia's Barrel Hat.
+Not counting Kidnapped because all items there are just placeholders for a trivia contest; they don't do anything.
 
 - Bell: Full Moon, Too Heavy, Bellacopia
 - Bomb: Dead Weight, Bellacopia

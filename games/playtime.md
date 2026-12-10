@@ -74,3 +74,24 @@ This is the whole list from `./README.md`, even things I know we'll never be abl
 | Kleptomania                  | 0:01:51 | 0:02:06 | |
 | All Fifty Two                | 0:05:47 | 0:05:47 | Oops my 100% test run came out faster than my Any%. Only difference is the hat. The BBB code is cheating, invalid. |
 | Just Below the Surface       | 0:01:56 | na      | Heavy RNG; will vary. |
+| Kidnapped                    | 0:00:38 | 0:06:20 | min..max difficulty. Heavy RNG. 38 seconds was definitely on the lucky side. |
+
+## The Under A Minute Club
+
+- 0:31 Sam-Sam
+- 0:35 Season of Penance
+- 0:38 Kidnapped
+- 0:39 Costume Conundrum
+- 0:40 License to Illuse
+- 0:47 Opener of Cages
+- 0:50 Humm Fu
+- 0:55 Goblin Kabobblin
+- 0:57 Dot's Wicked Garden
+
+## Longest Times
+
+Was about to call this the "over an hour club", but actually there aren't any that long yet. Bellacopia will be the first.
+
+- 0:36:46 Sitter 9
+- 0:22:29 Tag Team Adventure Quest
+- 0:21:23 Spelling Bee
