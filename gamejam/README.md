@@ -33,4 +33,4 @@ Where a question is debatable, eg judges' vs public vote for Uplifting, I take w
 |  26 | 2026-08-16 | Low Rez        | 696 |  38/123 | All Fifty Two          | Lull Skulls       | Mr Swop              | 3.771 |                                      |
 |  27 | 2026-09-13 | js13k          | 419 | 174/299 | Just Below the Surface | Spectral Horn     | Gallop of Color      | 3.303 |                                      |
 |  28 | 2026-09-27 | GDEX           | 500 |   2/  3 | You Could Use A Nap    | Sir Dude World    | Sir Dude World       | ----- | With Alex and Aster. Code. Results not published as of 2026-10-18. |
-|  29 | 2026-12-14 | Uplifting 10   |               | Kidnapped              |
+|  29 | 2026-12-14 | Uplifting 10   | 999 |   1/ 55 | Kidnapped              | Kidnapped         | Launchtime           | 3.442 | Public vote. #2 in judges' vote.     |

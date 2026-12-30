@@ -50,23 +50,18 @@ Game ideas floating around:
 - Clean Sweep. Dot runs a housekeeping service, and she has to clean the castle. The gag is that awesome adventure stuff happens, but is just a distraction from cleaning the floor.
 - Vampire Rescue. Sitter but vampires instead of children.
 - Sister Act: The Video Game. Multiplayer rhythm game for NES. If I ever figure out NES. Obviously we'll never get permission to distribute it, but it's still hilarious.
-- Dagger in the Dark: Murder mystery, works like a dinner party puzzle. There's a Pi project c 2014 called `mm` with the basic idea.
-- - Witnesses that speak a "foreign language", substitution cipher.
-- - Witnesses that have taken a vow of silence, so you have to wheel a chalkboard to them, sokobanny puzzles.
-- - Witnesses that demand a bribe, fetch quests. Oblique hint to want they want, like "I want something invented by somebody born on 11 February.". Light bulb! So you have to look things up.
-- - Quantumly entangled witnesses. Two witnesses give one clue. One the odd letters and one the evens.
-- - Liars. Must determine for each witness whether they tell the truth or not. Every witness gives two facts.
-- - Maybe you play three rounds per session: One straight, one with all tricks except Liars, then one with Liars.
-- - Somebody eating a lifetime supply of candy, so you have to cut off the candy flow to understand him.
-- - "I'll talk but not here. The walls have ears.", and you have to meet them at an appointed place and time, which you'll surely forget.
-- - Sleeping witnesses that you have to enter their dream. Maybe bump, wait one second, then bump again.
 - Some kind of open world trading and crafting game, with no universal currency.
 - - eg collect acorns in the forest, but the forest merchants don't want them. Acorns are valuable in the desert.
 - - Every commodity in the world is permanent and strictly limited. Like, trees don't grow back if you chop them down.
 - - Dance near an animal to take control of it. Rabbits can dug tunnels, birds can fly to the islands, etc. Each animal has its own inventory.
+- 3d with two projectors and polarity filters. Me and Alex have identical projectors, and I have a bunch of polarity glasses. Would this even work?
+- - The 50th anniversary of Star Wars is in 2027, a full 3d remake of that arcade game would be awesome for GDEX.
+- Werewolf tells you locations. His partners wenwolf, huwolf, watwolf, and wywolf answer other questions. (dunno what to do with that, just i want to use it somehow).
 
 Other things:
 
 - There should be a game jam where every participant gets dealt a specific disability to accomodate.
 - - Maybe we could work with a children's charity, and actually get specific kids to write for.
 - - Devs learn about accessibility, needy kids get a free custom game, everybody wins, innit?
+- Write a new DRM driver with better multi-monitor support.
+- Audio is always a nightmare. Can I write a more resilient ALSA driver?

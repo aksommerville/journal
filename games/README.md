@@ -26,21 +26,21 @@ LOC is the naive line count (`wc -l $(find src -name '*.[ch]' -or -name '*.js')`
 | 1993  | SLMOM 1..3                   | lil  | HyperCard       |                 | Missing, and good riddance, but worth remembering. |
 | 1995  | Pyromania 1                  | lil  | Mac             |                 | First native game I remember writing. |
 | 1995? | Super Bob                    | lil  | Mac             |                 | Lost. |
-| 1995  | Pyromania 3                  | lil  | Mac             |  161338         | I do have binaries. Size is of the SEA file, which I haven't been able to extract. Was there a 2? |
+| 1995  | Pyromania 3                  | lil  | Mac             |  710411         | Runs great in minivmac. Was there a 2? |
 | 1998? | Legacy of Kei                | BIG  | Mac             |                 | Lost, but damn I would love to see this one again. |
 | 1998? | Bob's Magical Journey        | lil  | HyperCard       |  221184         | Have. |
 | 1999? | J&A Demon Hunters            | lil  | Mac             |                 | Lost. |
-| 2000  | Master Zen                   | BIG  | Mac             | 3051520         | Have binaries. Notable also for music size: 1:03:27 across 19 songs. |
+| 2000  | Master Zen                   | BIG  | Mac             | 2920711         | Have binaries. Notable also for music size: 1:03:27 across 19 songs. |
 | 2000  | Diet Rock                    | lil  | Mac             |  193261         | Have binaries. |
-| 2001  | Swordsman Wong               | lil  | Mac             |  106496         | Have binaries. |
+| 2001  | Swordsman Wong               | lil  | Mac             |   84424         | Have binaries. |
 | 2001  | Demolition Crew              | lil  | Mac             |  120360         | Have binaries. Incompleteish. |
-| 2001  | Feed the Beast               | lil  | Mac             |   53248         | Have binaries. |
-| 2001  | Dog Catcher                  | lil  | Mac             |   36864         | Have binaries. |
+| 2001  | Feed the Beast               | lil  | Mac             |   32630         | Have binaries. |
+| 2001  | Dog Catcher                  | lil  | Mac             |   14347         | Have binaries. |
 | 2005  | Tic Tac Toe                  | lil  | Mac             |   58396         | Have binaries. |
-| 2005  | Minesweeper (Mac)            | lil  | Mac             |   57344         | Have binaries. |
-| 2005? | Tetris (Mac)                 | lil  | Mac             |   69632         | Have binaries. |
-| 2005  | Bandit                       | BIG  | Mac             | 3563520         | Have binaries. Runs, barely, on Pippin. |
-| 2007  | Rosie the Rivetter           | lil  | Mac             |  307200         | Have binaries. Very unfinished. |
+| 2005  | Minesweeper (Mac)            | lil  | Mac             |   46699         | Have binaries. |
+| 2005? | Tetris (Mac)                 | lil  | Mac             |   53865         | Have binaries. |
+| 2005  | Bandit                       | BIG  | Mac             | 3527456         | Have binaries. Runs, barely, on Pippin. |
+| 2007  | Rosie the Rivetter           | lil  | Mac             |  288828         | Have binaries. Very unfinished. |
 | 2006  | Tidy Bug                     | lil  | Mac             |  102400         | Have binaries. |
 | 2006  | Train                        | lil  | Mac             |  184320         | Have binaries. Unfinished. |
 | 2006? | Whack-A-Mole                 | lil  | Mac             |   90112         | Have binaries but haven't been able to run. Don't remember it. |

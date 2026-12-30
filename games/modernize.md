@@ -11,7 +11,7 @@ Then sorting those buckets by priority; best to pursue at the top.
 I don't have source for any of these but do have binaries.
 If we only want to run them, the best approach is emulation.
 To modernize I think the only option is to rewrite from scratch.
-For starters, we'd need tooling to extract the data. Would be a fun project in any case.
+For starters, we'd need tooling to extract the data. Would be a fun project in any case. ...2026-12-30: Done, see `unmac`.
 But don't try rewriting any until you're able to run it reliably under emulation. Otherwise, can't know you're building the same thing.
 
  - Bandit
@@ -84,7 +84,7 @@ If we're going to touch Too Heavy, I wouldn't mind an invasive rewrite to clean 
 Costume Conundrum isn't really my game, it's Alex's.
 And I don't think there's any need to change it.
 
- Costume Conundrum            | lil  | Native          |12447776 /  5557 | Code by Alex, music by Aster. |
+ - Costume Conundrum
 
 ## Shovel
 
@@ -153,3 +153,4 @@ Egg is my preferred platform today. No need to touch any of these.
  - Kleptomania
  - All Fifty Two
  - You Could Use A Nap
+ - Kidnapped

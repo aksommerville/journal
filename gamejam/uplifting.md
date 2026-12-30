@@ -43,6 +43,10 @@ Also: Star Sage throught the Sand Castle ; igor_iapu
 Public winner: Carry Me Home ; Infinity_Games_1
 My fave: boatiful ; troutmaster9000
 Also: Until the Air Runs Out ; PGad
+Judges' pick: boatiful ; troutmaster9000
 
 ## Uplifting 10
 2026-12-10 Contestant.
+Public winner: Kidnapped ; aksommerville
+My fave: Launchtime ; troutmaster9000
+Judges' pick: Where's My Pun ; Koala

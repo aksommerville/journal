@@ -21,3 +21,4 @@ Starting this list 2026-05-10, entirely possible I've missed some.
 |  15 | 2026-04-18 | COGG Clippers | Spelling Bee         |
 |  16 | 2026-06-06 | CORGS         | Bellacopia Maleficia |
 |  17 | 2026-10-18 | GDEX          | Bellacopia Maleficia |
+|  18 | 2026-12-12 | COGG Xmas     | Kidnapped            |
